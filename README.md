@@ -19,11 +19,11 @@ My airline industry experience provides firsthand insight into operational chall
 
 ## Featured Projects
 
-### [American Airlines Financial Performance & Risk Analysis](https://github.com/Roderick-Bargaineer/American-Airlines-Financial-Analysis.-)
+### [American Airlines Financial Performance & Risk Analysis](https://github.com/Roderick-Bargaineer/American-Airlines-Financial-Analysis)
 
 An independent financial modeling project examining airline revenue, operating expenses, profitability, fuel price exposure and projected financial performance.
 
-**Tools:** Python, Excel, Tableau
+**Tools:** Excel, Tableau
 
 ### [Inflight Wi-Fi & Customer Experience Analysis](https://github.com/Roderick-Bargaineer/Airline-WiFi-Satisfaction-Analysis)
 
