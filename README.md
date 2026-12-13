@@ -29,7 +29,9 @@ An independent financial modeling project examining airline revenue, operating e
 
 Analyzed over 100,000 applicable passenger survey responses using customer segmentation, statistical hypothesis testing and logistic regression to evaluate the predictive relationship between Wi-Fi ratings and passenger satisfaction.
 
-**Tools:** Python, SQL, DuckDB, Scikit-learn, Tableau
+**[Launch live Wi-Fi satisfaction simulator](https://airline-wifi-satisfaction-analysis-ph8infkpdxibyxogygv2ls.streamlit.app/)** — explore passenger segments and hypothetical Wi-Fi rating changes.
+
+**Tools:** Python, SQL, DuckDB, Scikit-learn, Tableau, Streamlit
 
 ### [Superstore Profitability Analysis](https://github.com/Roderick-Bargaineer/Superstore-Analysis)
 
